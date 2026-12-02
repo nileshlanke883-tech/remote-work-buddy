@@ -1,0 +1,18 @@
+{
+  "display_information": {
+    "name": "Remote Work Buddy",
+    "description": "Work sessions, break reminders, and a daily productivity summary.",
+    "background_color": "#2F6B5F"
+  },
+  "features": {
+    "bot_user": {"display_name": "Work Buddy", "always_online": false},
+    "slash_commands": [{
+      "command": "/buddy",
+      "description": "Track focus sessions and breaks",
+      "usage_hint": "start [work-minutes] [break-minutes] | stop | status | report",
+      "should_escape": false
+    }]
+  },
+  "oauth_config": {"scopes": {"bot": ["commands", "chat:write"]}},
+  "settings": {"socket_mode_enabled": true, "token_rotation_enabled": false}
+}
